@@ -55,3 +55,5 @@ input,select,textarea{padding:10px;border:1px solid #ddd;border-radius:10px;font
 .pie{width:150px;height:150px;border-radius:50%;margin:0 auto 10px}
 .leg{font-size:13px;margin:3px 0}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
 @media(max-width:900px){.grid3,.feats,.two,.three,.stats{grid-template-columns:1fr}.wrap,.head,.topbar{padding-left:16px;padding-right:16px}.adm{flex-direction:column}.side{width:100%}.cards3{grid-template-columns:1fr}}
+.hero.hasimg{aspect-ratio:1536/415;min-height:0;padding:0;background-size:100% 100%}
+.hero.hasimg .herotxt{display:none}

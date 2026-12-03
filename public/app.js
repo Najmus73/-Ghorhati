@@ -60,3 +60,4 @@ fetch('/api/products').then(r=>r.json()).then(d=>{
   $('#tiles').innerHTML=cats.map(c=>'<button class="tile" onclick="setCat(\''+c+'\')"><i>'+c[0]+'</i>'+c+'</button>').join('');
   renderBoxes();gl();shop();cartUI();
 });
+fetch('/api/products').then(r=>r.json()).then(d=>{if(d.hero){document.getElementById('hero').classList.add('hasimg');}});
