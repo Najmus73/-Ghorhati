@@ -40,7 +40,7 @@ function load(){
   return JSON.parse(fs.readFileSync(DB,'utf8'));
 }
 function save(d){fs.writeFileSync(DB,JSON.stringify(d,null,2));}
-function imgFiles(){try{return fs.readdirSync(IMG).filter(f=>/\.(png|jpe?g|webp|gif|svg)$/i.test(f));}catch(e){return [];}}
+function imgFiles(){try{return fs.readdirSync(IMG).filter(f=>/\.(png|jpe?g|webp|gif|svg|jfif)$/i.test(f));}catch(e){return [];}}
 function norm(s){return s.toLowerCase().replace(/\.[a-z]+$/,'').replace(/[^a-z0-9]/g,'');}
 function withImages(list){
   const files=imgFiles().filter(f=>!/logo|hero|banner/i.test(f));
@@ -105,3 +105,4 @@ app.post('/api/admin/products',(req,res)=>{
 });
 
 app.listen(PORT,()=>console.log('GhorHatti running: http://localhost:'+PORT+'  |  Admin: http://localhost:'+PORT+'/admin.html'));
+
