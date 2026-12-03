@@ -1,0 +1,46 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GhorHatti Admin</title><link rel="stylesheet" href="dash.css"></head><body>
+<div id="login"><form onsubmit="return doLogin(event)"><span class="bn">&#x0998;&#x09B0;&#x09B9;&#x09BE;&#x099F;&#x09BF;</span><i>GhorHatti Admin</i><input id="u" placeholder="Username" autocomplete="off"><input id="p" type="password" placeholder="Password"><div id="err"></div><button>Login</button></form></div>
+<div id="app" style="display:none">
+<aside><div class="logo"><span class="bn">&#x0998;&#x09B0;&#x09B9;&#x09BE;&#x099F;&#x09BF;</span><i>GhorHatti</i></div>
+<nav>
+<button class="on"><span>&#127968;</span>Dashboard</button>
+<button onclick="nav()"><span>&#128722;</span>Orders<b id="ob">0</b></button>
+<button onclick="nav()"><span>&#128230;</span>Products<em>&#8250;</em></button>
+<button onclick="nav()"><span>&#127873;</span>Ready Boxes</button>
+<button onclick="nav()"><span>&#128153;</span>GhorList</button>
+<button onclick="nav()"><span>&#128101;</span>Customers</button>
+<button onclick="nav()"><span>&#128450;</span>Categories</button>
+<button onclick="nav()"><span>&#128227;</span>Marketing<em>&#8250;</em></button>
+<button onclick="nav()"><span>&#128202;</span>Analytics</button>
+<button onclick="nav()"><span>&#9881;</span>Settings<em>&#8250;</em></button>
+<button onclick="nav()"><span>&#127911;</span>Support</button>
+</nav>
+<div class="promo"><img src="/img/house.jpg" alt="" onerror="this.style.display='none'">Together<br>We Build a<br>Better Home &#9825;</div>
+<div class="out"><nav><button onclick="logout()"><span>&#10162;</span>Logout</button></nav></div></aside>
+<main>
+<div class="top"><div class="s"><span>&#128269;</span><input placeholder="Search orders, products, or customers..."></div><div class="bell">&#128276;<b>0</b></div><div class="av"><i>A</i><div>Admin<small>Admin</small></div></div></div>
+<div class="hd"><div><h1>&#128202; Dashboard</h1><p>Welcome back, Admin! &#128075;</p></div><select><option>Last 30 Days</option><option>Last 7 Days</option><option>Today</option></select></div>
+<div class="stats">
+<div class="st g1"><span class="ic">&#128717;</span><div><p>Total Orders</p><h2><span id="s1">0</span><small>&#8593; 0%</small></h2></div><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 28H100" stroke="#2e7d4f" stroke-width="2" fill="none"/></svg></div>
+<div class="st g2"><span class="ic">&#128176;</span><div><p>Total Revenue</p><h2><span id="s2">&#2547;0</span><small>&#8593; 0%</small></h2></div><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 28H100" stroke="#f59a1b" stroke-width="2" fill="none"/></svg></div>
+<div class="st g1"><span class="ic">&#128101;</span><div><p>Total Customers</p><h2><span id="s3">0</span><small>&#8593; 0%</small></h2></div><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 28H100" stroke="#2e7d4f" stroke-width="2" fill="none"/></svg></div>
+<div class="st g4"><span class="ic">&#128230;</span><div><p>Total Products</p><h2><span id="s4">0</span><small>&#8593; 0%</small></h2></div><svg viewBox="0 0 100 30" preserveAspectRatio="none"><path d="M0 28H100" stroke="#6a4fc7" stroke-width="2" fill="none"/></svg></div>
+</div>
+<div class="row2">
+<div class="card chart"><h3>&#128202; Sales Overview<span class="lg"><span><i style="background:#0f6b3a"></i>This Month</span><span><i style="background:#a5d6a7"></i>Last Month</span></span></h3>
+<svg viewBox="0 0 640 235"><g stroke="#e8e8e8"><path d="M50 20H630M50 80H630M50 140H630M50 200H630"/></g><g font-size="13" fill="#444"><text x="8" y="25">15K</text><text x="8" y="85">10K</text><text x="14" y="145">5K</text><text x="14" y="205">0K</text></g><path d="M50 200H630" stroke="#a5d6a7" stroke-width="3"/><path d="M50 199H630" stroke="#0f6b3a" stroke-width="3"/><g font-size="13" fill="#444" text-anchor="middle"><text x="60" y="226">Day 1</text><text x="200" y="226">Day 8</text><text x="340" y="226">Day 15</text><text x="480" y="226">Day 22</text><text x="610" y="226">Day 30</text></g></svg></div>
+<div class="card"><h3>&#128722; Recent Orders<a onclick="nav()">See All &#8594;</a></h3><div id="ro"></div></div>
+</div>
+<div class="row4">
+<div class="card"><h3>&#127942; Top Selling Products<a onclick="nav()">See All &#8594;</a></h3><div id="tp"></div></div>
+<div class="card"><h3>&#127775; Sales by Category</h3><div class="pie"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="44" fill="none" stroke="#e6e6e6" stroke-width="30"/><text x="60" y="66" text-anchor="middle" font-size="18" font-weight="700" fill="#0f4d2e">0%</text></svg>
+<ul><li><span><i style="background:#2e7d32"></i>Home Decor</span><b>0%</b></li><li><span><i style="background:#f57c00"></i>Kitchen</span><b>0%</b></li><li><span><i style="background:#fdd835"></i>Storage</span><b>0%</b></li><li><span><i style="background:#43a047"></i>Personal Care</span><b>0%</b></li><li><span><i style="background:#a5d6a7"></i>Others</span><b>0%</b></li></ul></div></div>
+<div class="card"><h3>&#9889; Quick Actions</h3><div class="qa">
+<button onclick="nav()"><span>&#128230;</span>Add Product</button><button onclick="nav()"><span>&#127873;</span>Create Ready Box</button><button onclick="nav()"><span>&#128722;</span>Manage Orders</button>
+<button onclick="nav()"><span>&#128101;</span>View Customers</button><button onclick="nav()"><span>&#127991;</span>Update Offers</button><button onclick="nav()"><span>&#128202;</span>Check Reports</button></div></div>
+<div class="card grow"><h2>Grow<br>GhorHatti<br>Together</h2><p>Bring more comfort<br>to every home in Bangladesh.</p><button class="btn" onclick="nav()">View Campaigns &#8594;</button><img src="/img/house2.jpg" alt="" onerror="this.style.display='none'"></div>
+</div>
+</main></div>
+<div class="toast" id="toast"></div>
+<script src="dash.js"></script></body></html>

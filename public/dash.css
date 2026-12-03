@@ -1,0 +1,63 @@
+﻿*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI","Nirmala UI",Arial,sans-serif;background:#faf7f2;color:#1b1b1b}
+.bn{font-weight:800;font-family:"Nirmala UI","Segoe UI",sans-serif}
+#login{position:fixed;inset:0;background:#0f4d2e;display:flex;align-items:center;justify-content:center;z-index:99}
+#login form{background:#fff;border-radius:18px;padding:30px;width:340px;max-width:92%;display:flex;flex-direction:column;gap:12px;text-align:center}
+#login .bn{font-size:44px;color:#0f6b3a;line-height:1}
+#login input{padding:12px;border:1px solid #ddd;border-radius:10px;font:inherit}
+#login button,.btn{background:#0f4d2e;color:#fff;border:0;border-radius:10px;padding:12px;font:inherit;font-weight:600;cursor:pointer}
+#err{color:#d32f2f;font-size:13px;min-height:16px}
+#app{display:flex;min-height:100vh}
+aside{width:228px;background:linear-gradient(#0f4d2e,#0b3d24);color:#fff;display:flex;flex-direction:column;padding:18px 10px;position:sticky;top:0;height:100vh;flex-shrink:0}
+.logo{text-align:center;margin-bottom:18px}.logo .bn{font-size:40px;display:block;line-height:1}.logo i{font-size:14px}
+nav button{display:flex;align-items:center;gap:12px;width:100%;background:none;border:0;color:#fff;padding:10px 14px;border-radius:10px;font:inherit;font-size:15px;cursor:pointer;text-align:left}
+nav button.on{background:#2e7d4f}
+nav button b{margin-left:auto;background:#3ecf6e;border-radius:12px;padding:1px 9px;font-size:12px}
+nav button em{margin-left:auto;font-style:normal;opacity:.7}
+nav span{width:22px;text-align:center}
+.promo{margin-top:auto;border-radius:12px;overflow:hidden;background:#1c6b40;border:1px solid #3a8a5c;text-align:center;font-weight:700;font-size:17px;padding-bottom:12px}
+.promo img{width:100%;height:100px;object-fit:cover;display:block;margin-bottom:8px}
+.out{margin-top:14px;border-top:1px solid #fff3;padding-top:8px}
+main{flex:1;padding:0 26px 26px;min-width:0}
+.top{display:flex;align-items:center;gap:16px;padding:16px 0}
+.top .s{flex:1;max-width:550px;background:#fff;border:1px solid #e5ded2;border-radius:30px;padding:0 16px;display:flex;align-items:center;gap:8px}
+.top input{flex:1;border:0;outline:0;padding:12px 0;font:inherit;background:none}
+.bell{position:relative;margin-left:auto;font-size:22px}.bell b{position:absolute;top:-6px;right:-8px;background:#e53935;color:#fff;border-radius:50%;font-size:11px;padding:1px 6px}
+.av{display:flex;align-items:center;gap:10px;border-left:1px solid #ccc;padding-left:16px}.av i{width:40px;height:40px;border-radius:50%;background:#0f4d2e;color:#fff;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:700}
+.av small{display:block;color:#777}
+.hd{display:flex;align-items:center;justify-content:space-between;margin:6px 0 16px}
+.hd h1{margin:0;font-size:30px}.hd p{margin:2px 0 0;color:#555}
+.hd select{padding:10px 14px;border:1px solid #ddd;border-radius:10px;background:#fff;font:inherit}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:16px}
+.st{border-radius:14px;padding:16px;display:flex;align-items:center;gap:14px;position:relative;overflow:hidden;border:1px solid #0001}
+.st .ic{font-size:38px}.st p{margin:0;font-size:15px}.st h2{margin:2px 0;font-size:28px}.st h2 small{font-size:13px;color:#2e9e57;font-weight:600;margin-left:6px}
+.st svg{position:absolute;right:10px;bottom:6px;width:46%;height:34px}
+.g1{background:linear-gradient(135deg,#dff1dc,#cfe9cb)}.g2{background:linear-gradient(135deg,#fdeed8,#fbe0b6)}.g4{background:linear-gradient(135deg,#ece8f8,#ddd6f3)}
+.row2{display:grid;grid-template-columns:1.65fr 1fr;gap:16px;margin-bottom:16px}
+.row4{display:grid;grid-template-columns:1.1fr 1.1fr 1.1fr .95fr;gap:16px}
+.card{background:#fff;border-radius:14px;padding:16px;border:1px solid #0000000d;box-shadow:0 1px 6px #0000000a;min-width:0}
+.card h3{margin:0 0 12px;font-size:18px;display:flex;justify-content:space-between;align-items:center}
+.card h3 a{font-size:13px;font-weight:500;cursor:pointer}
+.lg{font-size:13px;display:flex;gap:14px;font-weight:400}.lg i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px}
+.chart svg{width:100%;height:auto;display:block}
+.empty{color:#888;text-align:center;padding:40px 0;font-size:14px}
+.orow{display:grid;grid-template-columns:48px 1fr auto auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #eee;font-size:14px}
+.pill{border-radius:14px;padding:5px 12px;font-size:13px;font-weight:600;background:#dff1dc;color:#2e7d32}
+.tp{display:grid;grid-template-columns:24px 40px 1fr auto;gap:10px;align-items:center;margin:12px 0}
+.tp>b{width:22px;height:22px;border-radius:50%;background:#ffc928;font-size:12px;display:flex;align-items:center;justify-content:center}
+.tp i,.orow i{width:40px;height:40px;background:#f0e9dc;border-radius:8px;display:block}
+.tp .bar{height:5px;background:#e6e6e6;border-radius:4px;margin-top:6px}
+.tp small{display:block;text-align:right;color:#777;font-size:12px}
+.pie{display:flex;align-items:center;gap:14px}.pie svg{width:150px;flex-shrink:0}
+.pie ul{list-style:none;margin:0;padding:0;font-size:12px;flex:1}.pie li{display:flex;justify-content:space-between;margin:8px 0}
+.pie li i{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px}
+.qa{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.qa button{background:#fff;border:1px solid #ddd;border-radius:10px;padding:14px 4px;font:inherit;font-size:12px;cursor:pointer}
+.qa span{display:block;font-size:26px;margin-bottom:6px}
+.grow{background:linear-gradient(#f1f6dd,#e3f1dc);position:relative;overflow:hidden;min-height:250px}
+.grow h2{margin:0;color:#0f6b3a;font-size:26px;line-height:1.1}
+.grow p{font-size:14px;margin:10px 0}
+.grow img{position:absolute;bottom:0;right:0;width:75%}
+.grow .btn{padding:8px 14px;font-size:13px;border-radius:20px;position:relative;z-index:2}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#0f4d2e;color:#fff;padding:10px 20px;border-radius:20px;display:none;z-index:100}
+@media(max-width:1200px){.stats,.row4{grid-template-columns:1fr 1fr}.row2{grid-template-columns:1fr}}
+@media(max-width:800px){aside{display:none}.stats,.row4{grid-template-columns:1fr}}
