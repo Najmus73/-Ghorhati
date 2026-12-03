@@ -1,0 +1,32 @@
+﻿<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GhorHatti - Cozy Home Marketplace</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="topbar"><span>Free Delivery on &#2547;999+ &nbsp;|&nbsp; Easy Return &nbsp;|&nbsp; Trusted by 1M+ Families</span><span><a href="/admin.html">Admin</a> &nbsp;|&nbsp; Track Order &nbsp;|&nbsp; Login / Sign Up</span></div>
+<header class="head">
+  <a class="brand" href="/"><img id="logo" alt="" style="display:none"><b id="logotxt">GhorHatti</b></a>
+  <input id="q" placeholder="Search for your perfect home &amp; lifestyle...">
+  <nav><a href="#top" class="pill on">Home</a><a href="#boxes" class="pill">Ready Boxes</a><a href="#cats" class="pill">Categories</a><a href="#ghorlist" class="pill">My GhorList</a></nav>
+  <button class="cartbtn" onclick="openCart()">&#128722;<span id="count">0</span></button>
+</header>
+<section class="hero" id="hero"><div class="herotxt"><h1>GhorHatti</h1><p>Home, needs and joy &mdash; all in one place!</p><a class="btn big" href="#boxes">Room-to-Room Ready Box</a><p class="muted">One box, a complete solution for your room.</p></div></section>
+<div class="strip"><span>&#128666; Fast &amp; Reliable Delivery</span><span>&#128274; Secure Payment</span><span>&#128230; Easy Return &amp; Refund</span><span>&#10084; Curated with Care</span><span>&#127911; Support (9AM - 9PM)</span></div>
+<div class="wrap grid3">
+  <div class="box" id="boxes"><h3>Our Ready Boxes</h3><p class="muted">Pick a theme, get everything you need!</p><div class="cards3" id="boxlist"></div></div>
+  <div class="box green" id="ghorlist"><h3>Your GhorList</h3><p class="muted">One Click Restock, Always Ready!</p><div id="gl"></div><button class="btn" style="margin-top:10px" onclick="restockAll()">Restock All</button></div>
+  <div class="box" id="cats"><h3>Shop by Category</h3><div class="tiles" id="tiles"></div></div>
+</div>
+<div class="wrap" id="shop"><h3>All Products</h3><div id="chips" class="chips"></div><div class="grid" id="grid"></div></div>
+<div class="wrap feats">
+  <div class="box"><h3>Why Choose GhorHatti?</h3><p>Local &amp; Trusted Brand &nbsp;|&nbsp; Quality Products &nbsp;|&nbsp; Proudly Bangladeshi</p></div>
+  <div class="box"><h3>Real People. Real Homes.</h3><p>"GhorHatti made my home more organized and beautiful!"<br>&mdash; Sadia Akter, Dhaka &#9733;&#9733;&#9733;&#9733;&#9733;</p></div>
+  <div class="box dark"><h3>Stay Inspired!</h3><p>Get home ideas, offers &amp; more.</p><div class="row"><input placeholder="Your Email Address"><button class="btn lime" onclick="toast('Subscribed!')">Subscribe</button></div></div>
+</div>
+<footer class="foot"><b>GhorHatti</b><span>About Us | Contact Us | FAQ | Return Policy | Terms &amp; Conditions</span><i>GhorHatti &mdash; Cozy home, happy life</i></footer>
+
+<div class="drawer" id="drawer"><div class="row"><h3>Your Cart</h3><button class="btn sm" onclick="closeCart()">Close</button></div>
+  <div id="lines" style="flex:1;overflow:auto"></div><div id="sum"></div><button class="btn big" onclick="checkout()">Checkout</button></div>
+<div class="modal" id="modal"><form onsubmit="placeOrder(event)"><h3>Checkout (Cash on Delivery)</h3>
+  <input id="cn" placeholder="Full name" required><input id="cp" placeholder="Phone number" required><textarea id="ca" placeholder="Full address" required></textarea>
+  <div id="msum"></div><button class="btn big">Place Order</button><button type="button" class="btn sm" style="background:#999" onclick="$('#modal').classList.remove('open')">Cancel</button></form></div>
+<div class="toast" id="toast"></div>
+<script src="app.js"></script></body></html>
