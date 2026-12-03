@@ -57,3 +57,5 @@ input,select,textarea{padding:10px;border:1px solid #ddd;border-radius:10px;font
 @media(max-width:900px){.grid3,.feats,.two,.three,.stats{grid-template-columns:1fr}.wrap,.head,.topbar{padding-left:16px;padding-right:16px}.adm{flex-direction:column}.side{width:100%}.cards3{grid-template-columns:1fr}}
 .hero.hasimg{aspect-ratio:1536/415;min-height:0;padding:0;background-size:100% 100%}
 .hero.hasimg .herotxt{display:none}
+.hero.hasimg{aspect-ratio:1536/415;min-height:0;padding:0;background-size:100% 100%}
+.hero.hasimg .herotxt{display:none}

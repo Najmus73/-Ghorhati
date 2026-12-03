@@ -61,3 +61,4 @@ fetch('/api/products').then(r=>r.json()).then(d=>{
   renderBoxes();gl();shop();cartUI();
 });
 fetch('/api/products').then(r=>r.json()).then(d=>{if(d.hero){document.getElementById('hero').classList.add('hasimg');}});
+fetch('/api/products').then(r=>r.json()).then(d=>{if(d.hero){document.getElementById('hero').classList.add('hasimg');}});
