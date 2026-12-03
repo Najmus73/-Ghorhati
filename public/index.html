@@ -8,11 +8,16 @@
 <nav><a href="#top" class="pill on">&#127968; Home</a><a href="#boxes" class="pill">&#128230; Ready Boxes</a><a href="#cats" class="pill">&#9638; Categories</a><a href="#ghorlist" class="pill">&#9825; My GhorList</a></nav>
 <button class="cartbtn" onclick="openCart()" aria-label="Cart">&#128722;<span id="count">0</span></button>
 </header>
-<section class="hero" id="top"><div class="herotxt">
+<section class="hero" id="top" style="background-image:url('/img/hero.png')"><div class="herotxt">
 <div class="bn huge">&#x0998;&#x09B0;&#x09B9;&#x09BE;&#x099F;&#x09BF;</div><div class="en">GhorHatti</div>
-<p class="tag">&#x09B8;&#x09AC; &#x098F;&#x0995; &#x099C;&#x09BE;&#x09DF;&#x0997;&#x09BE;&#x09DF;!<br>Home, needs and joy - all in one place</p>
+<p class="tag">&#x0998;&#x09B0;, &#x09AA;&#x09CD;&#x09B0;&#x09DF;&#x09CB;&#x099C;&#x09A8; &#x0986;&#x09B0; &#x0986;&#x09A8;&#x09A8;&#x09CD;&#x09A6;&#8212;<br>&#x09B8;&#x09AC; &#x098F;&#x0995; &#x099C;&#x09BE;&#x09DF;&#x0997;&#x09BE;&#x09DF;!</p>
 <a class="btn big" href="#boxes">&#128230; Room-to-Room Ready Box</a>
-<p class="small">One box, a complete solution for your room.</p></div></section>
+<p class="small">&#x098F;&#x0995;&#x099F;&#x09BF; &#x09AC;&#x0995;&#x09CD;&#x09B8;&#x09C7;&#x0987;, &#x0986;&#x09AA;&#x09A8;&#x09BE;&#x09B0; &#x0998;&#x09B0;&#x09C7;&#x09B0; &#x099C;&#x09A8;&#x09CD;&#x09AF; &#x09B8;&#x09AE;&#x09CD;&#x09AA;&#x09C2;&#x09B0;&#x09CD&#x09A3; &#x09B8;&#x09AE;&#x09BE;&#x09A7;&#x09BE;&#x09A8;!</p></div>
+<div class="ytag">&#x099B;&#x09CB;&#x099F; &#x099B;&#x09CB;&#x099F; &#x09B8;&#x09AC;&#x0995;&#x09BF;&#x099B;&#x09C1;&#x09B0;<br>&#x09AC;&#x09DC; &#x09B8;&#x09C1;&#x09AC;&#x09BF;&#x09A7;&#x09BE;!</div>
+<button class="arr l" onclick="slide(-1)" aria-label="Prev">&#8249;</button><button class="arr r" onclick="slide(1)" aria-label="Next">&#8250;</button>
+<div class="dots"><i></i><i></i><i></i><i></i></div>
+<script>var hs=['/img/hero.png','/img/living.jpg'],hi=0;function slide(d){hi=(hi+d+hs.length)%hs.length;document.getElementById('top').style.backgroundImage="url('"+hs[hi]+"')";}</script>
+</section>
 <div class="strip"><span>&#128666; Fast &amp; Reliable Delivery</span><span>&#128274; Secure Payment (SSL Encrypted)</span><span>&#128230; Easy Return &amp; Refund</span><span>&#9825; Curated with Care for Your Home</span><span>&#127911; Dedicated Support (9AM - 9PM)</span></div>
 <div class="wrap grid3">
 <div class="box" id="boxes"><h3>&#128230; Our Ready Boxes</h3><p class="muted">Pick a theme, get everything you need!</p><div class="cards3" id="boxlist"></div></div>
@@ -31,4 +36,5 @@
 <div class="modal" id="modal"><form onsubmit="placeOrder(event)"><h3>Checkout (Cash on Delivery)</h3><input id="cn" placeholder="Full name" required><input id="cp" placeholder="Phone number" required><textarea id="ca" placeholder="Full address" required></textarea><div id="msum"></div><button class="btn big">Place Order</button><button type="button" class="btn sm" style="background:#999" onclick="document.querySelector('#modal').classList.remove('open')">Cancel</button></form></div>
 <div class="toast" id="toast"></div>
 <script src="home.js"></script></body></html>
+
 
